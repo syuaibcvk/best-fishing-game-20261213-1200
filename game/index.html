@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dawn at Ember Lake — a fishing game</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="layout">
+  <section id="stage">
+    <canvas id="game" width="880" height="720" aria-label="Dawn at Ember Lake fishing game"></canvas>
+    <div id="banner" hidden></div>
+    <div id="catch-card" hidden></div>
+  </section>
+  <aside id="panel">
+    <header id="panel-head">
+      <h1>Dawn at Ember Lake</h1>
+      <p id="day-line">Day 1 · Dawn</p>
+      <div id="purse">
+        <span id="coins">Coins 40</span>
+        <span id="caught">Caught 0</span>
+        <span id="basket">Basket 0c</span>
+      </div>
+    </header>
+    <nav id="tabs">
+      <button data-tab="log" class="tab active">Catch Log</button>
+      <button data-tab="shop" class="tab">Tackle Shop</button>
+      <button data-tab="guide" class="tab">Lake Guide</button>
+    </nav>
+    <section id="tab-log" class="tab-page"></section>
+    <section id="tab-shop" class="tab-page" hidden></section>
+    <section id="tab-guide" class="tab-page" hidden></section>
+    <footer id="controls">
+      <p><b>Mouse</b> aim · <b>Hold + release</b> cast / reel</p>
+      <p><b>Space</b> cast, hook &amp; reel · <b>1 2 3</b> spot · <b>B</b> bait</p>
+      <p><b>E</b> end day &amp; sell · <b>H</b> help · <b>P</b> pause · <b>M</b> mute</p>
+    </footer>
+  </aside>
+</main>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
